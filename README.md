@@ -1,6 +1,6 @@
 # Cultural Events Platform Prototype
 
-[![CI](https://github.com/matheus-martinez-oliveira/cultural-events-prototype/actions/workflows/ci.yml/badge.svg)](https://github.com/matheus-martinez-oliveira/cultural-events-prototype/actions/workflows/ci.yml)
+[![CI](https://github.com/matheusmartinezai/cultural-events-prototype/actions/workflows/ci.yml/badge.svg)](https://github.com/matheusmartinezai/cultural-events-prototype/actions/workflows/ci.yml)
 
 **Academic project date:** May 2026
 
