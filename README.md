@@ -1,6 +1,8 @@
 # Cultural Events Platform Prototype
 
-[![CI](https://github.com/matheusmartinez776/cultural-events-prototype/actions/workflows/ci.yml/badge.svg)](https://github.com/matheusmartinez776/cultural-events-prototype/actions/workflows/ci.yml)
+[![CI](https://github.com/matheus-martinez-oliveira/cultural-events-prototype/actions/workflows/ci.yml/badge.svg)](https://github.com/matheus-martinez-oliveira/cultural-events-prototype/actions/workflows/ci.yml)
+
+**Academic project date:** May 2026
 
 A responsive web prototype reconstructed with AI assistance from the academic Extension Project II report in Systems Analysis and Development at Anhanguera University. The original source code was not available.
 
